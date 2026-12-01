@@ -150,7 +150,7 @@ platform app aislada está en el roadmap (F1).
 - **Tests:** Vitest (unit) + Playwright (e2e) + `@axe-core/playwright` (a11y).
 - **Pre-commit:** husky 9 + lint-staged + commitlint (`config-conventional`).
 - **CI:** GitHub Actions `.github/workflows/ci.yml` — jobs `quality`, `test`,
-  `build`, `smoke` (+ `audit` de workflows) en Node 22, pnpm 11, runners
+  `build`, `smoke` (+ `audit` de workflows) en Node 24, pnpm 11, runners
   GitHub-hosted (`ubuntu-latest`).
 - **Renovate:** bumps semanales de npm + github-actions (presets compartidos).
 - **Despliegue:** Vercel con Git integration (preview por PR).
