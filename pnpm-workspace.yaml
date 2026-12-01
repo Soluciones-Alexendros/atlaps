@@ -25,3 +25,4 @@ overrides:
   zod@>=4 <5: ">=4.6.6 <5" # GHSA-mrhx-c7xc-m3w5
   baseline-browser-mapping: ">=2.11.0" # GHSA-w5vr-8v7q-w6rv
   minimatch: "11.0.10" # GHSA-g3hv-75wg-m249 (alerta 67); el lock resolvía 11.0.3
+  cross-spawn@7: "7.1.2" # GHSA-ghv9-86vm-4v8m
