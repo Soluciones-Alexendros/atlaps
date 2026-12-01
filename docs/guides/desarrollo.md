@@ -2,13 +2,13 @@
 
 ### Propósito de este documento
 
-- **Objetivos:** Arrancar el monorepo en local (pnpm, Node 22) y saber qué documento actualizar según el tipo de cambio.
+- **Objetivos:** Arrancar el monorepo en local (pnpm, Node 24) y saber qué documento actualizar según el tipo de cambio.
 - **Estructura:** Requisitos → arranque → comprobaciones antes del PR → tabla «dónde documentar».
 - **Contenido a integrar según contexto:** Adapta Node, lockfile y scripts de este repo. No copies un setup npm de otra CLI. No cambies la estética blueprint ni las fuentes self-host.
 
 ## Requisitos
 
-- Node.js ≥ 22 (`engines.node`)
+- Node.js 24 (`engines.node` 24.x, ver `.nvmrc`)
 - pnpm 11 (`packageManager` en `package.json`)
 - Copia `.env.example` a `.env.local` si vas a probar el formulario de contacto (Resend). Sin `RESEND_API_KEY` el endpoint falla cerrado en producción.
 

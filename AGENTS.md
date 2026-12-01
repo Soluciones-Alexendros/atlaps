@@ -51,7 +51,7 @@ Una sesión = una unidad cohesiva. PR pequeño. Mensajes al humano y commits en 
 
 ## Stack y comandos
 
-- Node ≥ 22, pnpm 11 (`packageManager`), Next.js 16 App Router, TypeScript 6, Tailwind v4, Vitest, Playwright
+- Node 24 (`engines.node` 24.x), pnpm 11 (`packageManager`), Next.js 16 App Router, TypeScript 6, Tailwind v4, Vitest, Playwright
 - Coverage: objetivo de flota **≥ 70 %**. Este repo aún no endurece el gate de Vitest (baseline F0); no lo bajes si se añade.
 
 ```bash
