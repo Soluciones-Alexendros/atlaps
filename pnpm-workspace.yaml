@@ -8,7 +8,7 @@ allowBuilds:
 # pnpm 11 reads overrides here, not from package.json#pnpm.
 # Transitivas cuyo padre no puede subir al mínimo parchado (Dependabot 2026-10-31).
 overrides:
-  vite: ">=8.1.6" # GHSA-587h-7wmj-h5pm
+  vite: ">=8.3.7 <=8.4.4" # GHSA-p4f5-76q4-ffq7 (evita 8.4.5 por minimumReleaseAge)
   # fast-uri 3.x y 4.x tienen parches distintos; forzar ambos rangos.
   fast-uri@>=3 <4: ">=3.1.6 <4"
   fast-uri@>=4 <5: ">=4.2.3 <5" # GHSA-333x-w4r6-6crp, GHSA-xhq7-xmqj-769h, medias
