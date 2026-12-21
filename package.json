@@ -65,7 +65,7 @@
     "react-umd-18": "npm:react@18.3.1",
     "tailwindcss": "4.3.1",
     "typescript": "6.0.3",
-    "vite": "8.1.6",
+    "vite": "8.4.5",
     "vitest": "4.1.12"
   },
   "lint-staged": {
