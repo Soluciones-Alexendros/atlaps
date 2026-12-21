@@ -8,7 +8,7 @@ allowBuilds:
 # pnpm 11 reads overrides here, not from package.json#pnpm.
 # Transitivas cuyo padre no puede subir al mínimo parchado (Dependabot 2026-10-31).
 overrides:
-  vite: ">=8.1.6" # GHSA-587h-7wmj-h5pm
+  vite: ">=8.3.7 <=8.4.4" # GHSA-p4f5-76q4-ffq7 (evita 8.4.5 por minimumReleaseAge)
   # fast-uri 3.x y 4.x tienen parches distintos; forzar ambos rangos.
   fast-uri@>=3 <4: ">=3.1.6 <4"
   fast-uri@>=4 <5: ">=4.2.3 <5" # GHSA-333x-w4r6-6crp, GHSA-xhq7-xmqj-769h, medias
@@ -26,3 +26,6 @@ overrides:
   baseline-browser-mapping: ">=2.11.0" # GHSA-w5vr-8v7q-w6rv
   minimatch: "11.0.10" # GHSA-g3hv-75wg-m249 (alerta 67); el lock resolvía 11.0.3
   cross-spawn@7: "7.1.2" # GHSA-ghv9-86vm-4v8m
+  # semver 6.x y 7.x tienen parches distintos; forzar ambos rangos.
+  semver@>=6 <7: ">=6.3.2 <7" # GHSA-rfgr-cjwv-66j6
+  semver@>=7 <8: ">=7.8.6 <8" # GHSA-rfgr-cjwv-66j6
